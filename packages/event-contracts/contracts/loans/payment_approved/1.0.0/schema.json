@@ -1,0 +1,15 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "corp.ar.loans.payment_approved.v1",
+  "title": "Payment Approved",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["paymentId", "loanId", "amount", "currency"],
+  "properties": {
+    "paymentId": { "type": "string", "format": "uuid" },
+    "loanId": { "type": "string" },
+    "amount": { "type": "number", "minimum": 0 },
+    "currency": { "type": "string", "minLength": 1 }
+  }
+}
+

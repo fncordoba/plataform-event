@@ -1,0 +1,13 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "dist",
+    "paths": {
+      "@packages/events-sdk": ["../../packages/events-sdk/src"],
+      "@packages/event-contracts": ["../../packages/event-contracts/src"]
+    }
+  },
+  "include": ["src"]
+}
+

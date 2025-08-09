@@ -1,0 +1,10 @@
+{
+  "name": "@packages/hygen-templates",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "echo nada que construir",
+    "test": "jest --passWithNoTests"
+  }
+}
+
